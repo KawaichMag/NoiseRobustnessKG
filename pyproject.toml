@@ -1,0 +1,36 @@
+[project]
+name = "noiserobustnesskg"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ipywidgets>=8.1.8",
+    "lxml>=6.1.0",
+    "matplotlib>=3.10.9",
+    "mwparserfromhell>=0.7.2",
+    "mwxml>=0.3.8",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pykeen>=1.11.1",
+    "seaborn>=0.13.2",
+    "spicy>=0.16.0",
+    "torch>=2.11.0",
+    "tqdm>=4.67.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu130" },
+]
+torchvision = [
+    { index = "pytorch-cu130" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
